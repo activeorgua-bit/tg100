@@ -27,16 +27,16 @@ h1{font-size:clamp(34px,6vw,58px);line-height:1.02;font-weight:800;font-stretch:
 h2{font-size:clamp(26px,3.6vw,38px);line-height:1.08;font-weight:800;font-stretch:112%;margin:0 0 14px;padding-top:18px;border-top:6px solid var(--rule)}
 h3{font-size:19px;line-height:1.25;font-weight:700;margin:26px 0 8px}
 a{color:inherit;text-decoration-color:var(--neg);text-underline-offset:3px}
-p,ul,ol{max-width:68ch}
+p,ul,ol{max-width:min(100%,820px)}
 li{margin:4px 0}
 .band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
 header.band{padding-bottom:10px}
 .sub{font:600 clamp(20px,2.6vw,28px)/1.25 "Roboto Flex",system-ui,sans-serif;max-width:36em;margin:-4px 0 22px;text-wrap:balance}
-.lead{font-size:20px;line-height:1.5;max-width:60ch}
-.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 28px;margin:26px 0 8px;padding-top:14px;border-top:2px solid var(--rule)}
+.lead{font-size:20px;line-height:1.5}
+.k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin:26px 0 8px;padding-top:14px;border-top:2px solid var(--rule)}
 .k div{font:15px/1.35 "Roboto Flex",sans-serif;color:var(--mute)}
-.k b{display:block;font-size:clamp(38px,5vw,56px);line-height:1;font-weight:800;font-stretch:112%;color:var(--ink);margin-bottom:6px}
+.k b{display:block;white-space:nowrap;font-size:clamp(30px,4vw,56px);line-height:1;font-weight:800;font-stretch:112%;color:var(--ink);margin-bottom:6px}
 .k b.r{color:var(--neg)}.k b.p{color:var(--pos)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--hair);display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);font-size:14px}
 nav a{flex:none;text-decoration:none;padding:12px 10px;color:var(--mute)}
@@ -61,7 +61,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .row .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
 .stackbar{display:flex;height:44px;gap:2px;font:600 14px/44px "Roboto Flex",sans-serif;color:#fff}
 .stackbar div{padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.callout{border-left:6px solid var(--neg);padding:6px 0 6px 18px;margin:22px 0;max-width:66ch;font-size:19px}
+.callout{border-left:6px solid var(--neg);padding:6px 0 6px 18px;margin:22px 0;max-width:min(100%,820px);font-size:19px}
 .note{font-size:14px;line-height:1.45;color:var(--mute);max-width:80ch}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;font-size:15px;margin:10px 0 20px}
@@ -81,7 +81,8 @@ footer{border-top:6px solid var(--rule)}
 @media(max-width:600px){body{font-size:16px}.lead{font-size:18px}table{font-size:13px}.row{grid-template-columns:minmax(80px,120px) minmax(0,1fr) 54px}
 .stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 #f-narr .row{grid-template-columns:minmax(140px,1fr) minmax(60px,140px) 30px}
-.tldr{margin:24px 0 8px;max-width:72ch}
+.tldr{margin:24px 0 8px}
+@media(max-width:620px){.k{grid-template-columns:repeat(2,minmax(0,1fr))}.k b{font-size:38px}}
 .tldr h2{border-top:0;padding-top:10px;font-size:24px}
 .tldr p{font-size:18px;line-height:1.5}
 </style>
