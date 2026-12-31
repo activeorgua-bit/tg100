@@ -71,6 +71,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 .ctl{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px;align-items:center;font:14px "Roboto Flex",sans-serif}
 button{font-size:15px;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:6px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:disabled{opacity:.35;cursor:default}
+#seis-ctl button:not([data-z=all]){min-width:44px;padding:0 10px;font-size:18px}
 button:focus-visible,input:focus-visible{outline:3px solid var(--neg);outline-offset:2px}
 input[type=range]{width:min(520px,100%);accent-color:var(--neg);height:44px}
 #tip{position:fixed;pointer-events:none;z-index:20;background:var(--tip);color:var(--tipink);font:13px/1.4 "Roboto Flex",sans-serif;padding:8px 10px;border-radius:6px;max-width:280px;opacity:0;transition:opacity .1s}
@@ -224,8 +226,9 @@ html.pn-on{overflow:hidden}
 </figure>
 <p data-e="59">На графіку нижче — перші 20 каналів рейтингу Telemetrio: четвірка й дев'ятка вмикаються разом, хвиля за хвилею, пів року поспіль, а сусіди по рейтингу тих самих тем не чіпають.</p>
 <figure class="fig" id="f-seis">
-<figcaption data-e="60"><b>Скоординованість публікацій</b>Канали — за порядком у рейтингу Telemetrio (число перед назвою — місце в топ-100, після — у скількох із 215 негативних хвиль про НАБУ канал взяв участь). Кожна риска — участь в одній хвилі. Наведіть, щоб побачити тему хвилі.</figcaption>
+<figcaption data-e="60"><b>Скоординованість публікацій</b>Канали — за порядком у рейтингу Telemetrio (число перед назвою — місце в топ-100, після — у скількох із 215 негативних хвиль про НАБУ канал взяв участь). Кожна риска — участь в одній хвилі. Наведіть, щоб побачити тему хвилі. Кнопками + і − можна наблизити графік аж до годин, а наближений — перетягувати вбік.</figcaption>
 <div class="legend"><span data-e="g19"><i style="background:var(--neg)"></i>четвірка</span><span data-e="g20"><i style="background:var(--s1)"></i>дев'ятка</span><span data-e="g21"><i style="background:var(--s2)"></i>«Труха»</span><span data-e="g22"><i style="background:var(--s4)"></i>інші</span></div>
+<div class="ctl" id="seis-ctl"><button data-z="out" aria-label="Віддалити">−</button><button data-z="in" aria-label="Наблизити">+</button><button data-z="l" aria-label="Раніше">←</button><button data-z="r" aria-label="Пізніше">→</button><button data-z="all">Увесь період</button><span class="status" id="seis-rng" aria-live="polite"></span></div>
 <svg class="ch" id="c-seis" role="img" aria-label="Участь перших 20 каналів рейтингу Telemetrio у негативних хвилях про НАБУ за датами"></svg>
 </figure>
 <p data-e="61">І це точно не випадкові збіги. Times of Ukraine і «Реальна Війна» ділилися майже дослівними копіями про НАБУ 32 рази, Times of Ukraine і «Україна Online» — 27, «Реальна Війна» і «Україна Online» — 26. Груп, де той самий текст вийшов щонайменше у трьох каналах різних брендів, про НАБУ — 98, і більш як у половині з них на це вистачило пів години.</p>
@@ -297,11 +300,6 @@ html.pn-on{overflow:hidden}
 <p data-e="119"><b>Мережа А</b> натомість живе поза «Трухою»: 270 коментарів у десяти каналах, найбільше в «Україна Online», Times of Ukraine та INSIDER UA, і 232 з них — за 11–23 вересня. Переважно вона хвалила Кирила Буданова — <a href="https://t.me/times_ukraina/73305">за «Гулівер»</a> (Times of Ukraine), промову про когнітивну війну («Спокійна, тверда мова. Без популізму») і перемовини в США, а також агітувала за мир по лінії фронту («Мир — да. Здача — ні»). А 15 вересня 19 акаунтів за годину назвали справу СБУ про підготовку терактів, де фігурує керівник обласного осередку «відомої політсили», <a href="https://t.me/uaonlii/132495">переслідуванням опозиції без доказів</a> («Україна Online»). 17 із них тоді ж <a href="https://t.me/u_now/212444">написали про це</a> і в «Украина Сейчас», а 17 акаунтів, здебільшого ті самі, — у приватному каналі «Тризуб».</p>
 <p data-e="155"><b>Мережа Г</b> почала активність 11 жовтня в INSIDER UA з <a href="https://t.me/insiderukr/135855">допису про новий образ</a> Юлії Володимирівни: за три дні коментували 39 акаунтів («Майбутня президентка! Найкрасивіша жінка в Україні»). Далі були рейтинги, бронювання й мобілізація, податок на посилки, застава Тимошенко у ВАКС та «<a href="https://t.me/insiderukr/139265">зовнішнє управління</a>». 10 листопада 14 акаунтів за три години написали під дописами про Ющенка у трьох каналах: «<a href="https://t.me/novynu_ukraina/79007">Новини: Україна</a>», «<a href="https://t.me/ukrnews_radar/48243">Україна Новини Live</a>» і приватному «Сірому Кардиналі» («У Тимошенко вкрали президентство, а нам привели війну в дім»). А 17 грудня 39 акаунтів за вісім годин написали під дописом про НАБУ, САП і ВАКС як «<a href="https://t.me/times_ukraina/78483">корпоративний клуб</a>». 23 грудня 20 акаунтів за неповні дві з половиною години залишили по коментарю під дописом, де САП звинувачують у розпродажі землі на Боржаві («<a href="https://t.me/times_ukraina/78780">460 гектарів Карпат за безцінь</a>»).</p>
 <p data-e="129"><b>Мережа Д</b> найбільша й найактивніша: 14,1 тис. коментарів, з них 12,5 тис. у листопаді й грудні. Почала вона не з НАБУ. У вересні й жовтні її головною темою був мир (кожен п'ятий коментар), а на НАБУ припадало 2–3%. У листопаді — вже 28%, і пише вона про НАБУ майже завжди погано (89% негативу). Найбільша хвиля була 15 грудня: 37 акаунтів за шість хвилин під дописом про НАБУ й УНН («<a href="https://t.me/times_ukraina/78378">скільки можна від журналістів морозиться</a>», Times of Ukraine). Решта цілей збігається з мережею В: «Українська правда» й Томаш Фіала («<a href="https://t.me/times_ukraina/77531">Фіала, повчати українців патріотизму легко. А як щодо власних податків?</a>»), Михайло Федоров, директор БЕБ Цивінський, Віталій Шабунін. А хвалить мережа мера Харкова Ігоря Терехова («<a href="https://t.me/truexanewsua/148853">Терехов за мир</a>») і Данила Гетманцева.</p>
-<figure class="fig" id="f-botwaves">
-<figcaption data-e="126"><b>Ті самі мережі — на десятках тем</b>Усі знайдені коментарі акаунтів п'яти мереж у 56 каналах, по днях. У 18 малих каналах акаунти мереж Г і Д шукали вибірково, і там їх майже немає. Наведіть на стовпчик, щоб побачити тему хвилі.</figcaption>
-<div class="legend"><span data-e="g33"><i style="background:var(--s1)"></i>мережа А</span><span data-e="g34"><i style="background:var(--s2)"></i>мережа Б</span><span data-e="g35"><i style="background:var(--s3)"></i>мережа В</span><span data-e="g36"><i style="background:var(--s5)"></i>мережа Г</span><span data-e="g37"><i style="background:var(--s6)"></i>мережа Д</span></div>
-<svg class="ch" id="c-botwaves" role="img" aria-label="Коментарі мереж акаунтів по днях за весь період, з темами хвиль"></svg>
-</figure>
 <figure class="fig" id="f-bottopics">
 <figcaption data-e="127"><b>Про що і де писали мережі коментаторів</b>Кожна точка — хвиля: акаунти мережі за пів години — годину коментують той самий допис. Розмір — кількість коментарів, «×6» — шість дописів того дня. Для мережі Г хвиля — це від 9 акаунтів під одним дописом, часто протягом доби. Для мережі Д — від 10 акаунтів за годину, і лише теми, де набралося щонайменше 50 коментарів. Теми коментарів Г і Д визначила мовна модель.</figcaption>
 <div class="legend"><span data-e="g38"><i style="background:var(--s1)"></i>мережа А</span><span data-e="g39"><i style="background:var(--s2)"></i>мережа Б</span><span data-e="g40"><i style="background:var(--s3)"></i>мережа В</span><span data-e="g41"><i style="background:var(--s5)"></i>мережа Г</span><span data-e="g42"><i style="background:var(--s6)"></i>мережа Д</span></div>
@@ -470,7 +468,7 @@ rows('c-agree2',[{h:'Згода з критикою НАБУ'},{l:'четвір�
 rows('c-agree3',[{l:'бойова СБУ (947 дописів)',v:57,c:'--pos'},{l:'тилова СБУ (1 410 дописів)',v:32,c:'--mute'}],100,v=>v+'%',(r,i)=>PN.agree('Коментарі під позитивними дописами: '+(i?'тилова':'бойова')+' СБУ',{pid:9,side:'p',front:i?'R':'F'}));
 [['c-origin',[[86,'--pos','СБУ першою','86 з 127'],[29,'--s3','канали першими','29'],[12,'--neg','без офіційного','12']]],['c-start-neg',[[53,'--neg','четвірка','53 з 139'],[50,'--s1','дев\'ятка','50'],[13,'--s2','«Труха»','13'],[23,'--s4','інші канали','23']]]].forEach(([id,rows])=>{const el=document.getElementById(id);if(el)el.innerHTML=rows.map(([v,c,t,l])=>`<div style="flex:${v};background:var(${c})" title="${t}: ${v}">${l}</div>`).join('');});
 
-Object.entries({"c-bodies": "Натисніть на кольорову частину смуги, щоб відкрити дописи.", "c-week": "Натисніть на стовпчик, щоб відкрити дописи за тиждень.", "c-bodyweek": "Натисніть на лінію в потрібному тижні, щоб відкрити дописи.", "c-month": "Натисніть на точку, щоб відкрити дописи за місяць.", "c-chtop": "Натисніть на частину смуги, щоб відкрити ці дописи.", "c-gap": "Натисніть на точку, щоб відкрити дописи каналу.", "c-heat": "Натисніть на клітинку, щоб відкрити дописи.", "c-cluster": "Натисніть на точку, щоб відкрити дописи групи.", "c-waves": "Натисніть на стовпчик, щоб відкрити хвилі та їхні дописи.", "c-narr-neg": "Натисніть на рядок, щоб відкрити хвилі та їхні дописи.", "c-seis": "Натисніть на позначку, щоб відкрити хвилю.", "c-copies": "Натисніть на рядок, щоб порівняти тексти копій.", "c-cost": "Натисніть на рядок, щоб відкрити дописи з цінами.", "c-agree1": "Натисніть на рядок, щоб відкрити коментарі.", "c-agree3": "Натисніть на рядок, щоб відкрити коментарі.", "c-graph": "Натисніть на вузол, щоб відкрити всі коментарі акаунта.", "c-botwaves": "Натисніть на стовпчик, щоб відкрити коментарі за день.", "c-bottopics": "Натисніть на точку, щоб відкрити коментарі хвилі."}).forEach(([k,t])=>PN.hint(k,t));
+Object.entries({"c-bodies": "Натисніть на кольорову частину смуги, щоб відкрити дописи.", "c-week": "Натисніть на стовпчик, щоб відкрити дописи за тиждень.", "c-bodyweek": "Натисніть на лінію в потрібному тижні, щоб відкрити дописи.", "c-month": "Натисніть на точку, щоб відкрити дописи за місяць.", "c-chtop": "Натисніть на частину смуги, щоб відкрити ці дописи.", "c-gap": "Натисніть на точку, щоб відкрити дописи каналу.", "c-heat": "Натисніть на клітинку, щоб відкрити дописи.", "c-cluster": "Натисніть на точку, щоб відкрити дописи групи.", "c-waves": "Натисніть на стовпчик, щоб відкрити хвилі та їхні дописи.", "c-narr-neg": "Натисніть на рядок, щоб відкрити хвилі та їхні дописи.", "c-seis": "Натисніть на позначку, щоб відкрити хвилю.", "c-copies": "Натисніть на рядок, щоб порівняти тексти копій.", "c-cost": "Натисніть на рядок, щоб відкрити дописи з цінами.", "c-agree1": "Натисніть на рядок, щоб відкрити коментарі.", "c-agree3": "Натисніть на рядок, щоб відкрити коментарі.", "c-graph": "Натисніть на вузол, щоб відкрити всі коментарі акаунта.", "c-bottopics": "Натисніть на точку, щоб відкрити коментарі хвилі."}).forEach(([k,t])=>PN.hint(k,t));
 /* static series used before data loads */
 const WAVES=[[11,41],[9,24],[18,25],[7,15],[92,59],[78,24]];
 reg('c-waves',()=>{
@@ -668,20 +666,44 @@ fetch('data.json').then(r=>r.json()).then(D=>{
  });
 
  /* seismograph */
- reg('c-seis',()=>{
-  const S=D.seis,svg=d3.select('#c-seis'),W=svg.node().clientWidth,rh=22,lab=W<520?146:170,H=S.ch.length*rh+30;svg.attr('height',H).selectAll('*').remove();
-  const P=d3.timeParse('%Y-%m-%d'),x=d3.scaleTime([P('2026-07-01'),P('2026-12-31')],[lab+6,W-8]);
-  const MN=['лип','сер','вер','жов','лис','гру'];
-  svg.append('g').attr('class','grid').selectAll('line').data(d3.timeMonths(P('2026-07-01'),P('2026-12-31'))).join('line').attr('x1',x).attr('x2',x).attr('y1',0).attr('y2',H-24);
-  svg.append('g').selectAll('text').data(d3.timeMonths(P('2026-07-01'),P('2026-12-31'))).join('text').attr('x',d=>x(d)+3).attr('y',H-8).text(d=>MN[d.getMonth()-6]);
+ /* coordination chart: minutes of Kyiv time since 1 July; the visible window is SV */
+ const S1=184*1440,SMIN=2*1440;let SV=[0,S1];
+ const sDate=t=>new Date(Date.UTC(2026,6,1)+t*6e4),sDm=t=>{const d=sDate(t);return String(d.getUTCDate()).padStart(2,'0')+'.'+String(d.getUTCMonth()+1).padStart(2,'0')},sHm=t=>{const d=sDate(t);return String(d.getUTCHours()).padStart(2,'0')+':'+String(d.getUTCMinutes()).padStart(2,'0')};
+ const drawSeis=()=>{
+  const S=D.seis,svg=d3.select('#c-seis'),W=svg.node().clientWidth,rh=22,lab=W<520?146:170,H=S.ch.length*rh+30,[a,b]=SV,days=(b-a)/1440,full=b-a>=S1;svg.attr('height',H).selectAll('*').remove();
+  const x=d3.scaleLinear([a,b],[lab+6,W-8]),MN=['лип','сер','вер','жов','лис','гру'],PX=(W-lab-14)/(b-a);
+  let T;if(days>75)T=d3.range(6).map(m=>[(Date.UTC(2026,6+m,1)-Date.UTC(2026,6,1))/6e4,MN[m]]);
+  else{const st=[360,720,1440,2880,7*1440,14*1440].find(s=>s*PX>=46)||14*1440,o=st%(7*1440)?0:5*1440;T=d3.range(o+Math.ceil((a-o)/st)*st,b,st).map(t=>[t,t%1440?sHm(t):sDm(t)])}
+  T=T.filter(t=>t[0]>=a&&t[0]<b);
+  svg.append('clipPath').attr('id','seis-clip').append('rect').attr('x',lab+4).attr('y',0).attr('width',Math.max(0,W-lab-10)).attr('height',H);
+  svg.append('g').attr('class','grid').selectAll('line').data(T).join('line').attr('x1',d=>x(d[0])).attr('x2',d=>x(d[0])).attr('y1',0).attr('y2',H-24);
+  svg.append('g').selectAll('text').data(T.filter(d=>x(d[0])<W-30)).join('text').attr('x',d=>x(d[0])+3).attr('y',H-8).text(d=>d[1]);
   S.ch.forEach((c,i)=>{const y0=i*rh;
    svg.append('line').attr('x1',lab+6).attr('x2',W-8).attr('y1',y0+rh/2).attr('y2',y0+rh/2).attr('stroke','var(--hair)');
    svg.append('text').attr('class','ink').attr('x',0).attr('y',y0+rh/2+4).style('font-weight',c[1]=='four'?700:400).style('font-size','12px').text((c[0].length>20&&W<520?c[0].slice(0,18)+'…':c[0])+' · '+c[2]);});
-  const g=svg.append('g');
-  S.waves.forEach(w=>w[2].forEach(i=>g.append('rect').attr('x',x(P(w[0]))-1).attr('y',i*rh+3).attr('width',2.5).attr('height',rh-6).attr('fill',`var(${GC[S.ch[i][1]]})`)));
-  svg.append('g').selectAll('rect').data(S.waves).join('rect').attr('x',d=>x(P(d[0]))-3).attr('width',6).attr('y',0).attr('height',H-24).attr('fill','transparent')
-   .on('mousemove',(e,d)=>show(e,`<b>${dm(d[0])}</b> · ${d[3]} каналів<br>${esc(d[1])}`)).on('mouseleave',hide).call(clk,(e,d)=>PN.waves('Хвилі проти НАБУ і САП, '+dm(d[0]),{pid:8,side:0,day:d[0]}),1);
- });
+  const M=[];S.waves.forEach((w,k)=>w[2].forEach((i,j)=>{const t=w[4][j];if(t>=a&&t<=b)M.push({k,i,t,x:x(t)})}));
+  const mk=svg.append('g').attr('clip-path','url(#seis-clip)').selectAll('rect').data(M).join('rect').attr('class','mk').attr('x',d=>d.x-1.25).attr('y',d=>d.i*rh+3).attr('width',days>20?2.5:4).attr('height',rh-6).attr('fill',d=>`var(${GC[S.ch[d.i][1]]})`);
+  document.getElementById('seis-rng').textContent=days>7?sDm(a)+' — '+sDm(b-1):sDm(a)+' '+sHm(a)+' — '+sDm(b-1)+' '+sHm(b-1);
+  document.querySelectorAll('#seis-ctl button').forEach(q=>{const z=q.dataset.z;q.disabled=z=='in'?b-a<=SMIN:z=='l'?a<=0:z=='r'?b>=S1:full});
+  /* the nearest mark under the pointer decides which wave is shown */
+  const near=e=>{const [px,py]=d3.pointer(e,svg.node()),r=Math.floor(py/rh);let m=null,s=1e9;for(const d of M){const v=Math.abs(d.x-px)+(d.i===r?0:4+Math.abs(d.i-r)*.2);if(v<s){s=v;m=d}}return m&&Math.abs(m.x-px)<=14?m:null};
+  const lit=k=>mk.attr('opacity',k==null?1:d=>d.k===k?1:.25);let drag=null,moved=false,last=null;
+  svg.append('rect').attr('class','hit').attr('x',lab+6).attr('y',0).attr('width',Math.max(0,W-lab-14)).attr('height',H-24).attr('fill','transparent').style('cursor',full?'pointer':'grab').style('touch-action','pan-y pinch-zoom')
+   .on('pointerdown',e=>{moved=false;last=near(e);if(!full&&e.button===0)drag={x:e.clientX,v:[...SV]}})
+   .on('pointermove',e=>{if(drag&&e.buttons){const dx=e.clientX-drag.x;if(moved||Math.abs(dx)>4){moved=true;SD=drag;hide();return}}
+    const m=near(e);if(!m){lit(null);hide();return}const w=S.waves[m.k];lit(m.k);show(e,`<b>${dm(w[0])}, ${sHm(m.t)}</b> · ${esc(S.ch[m.i][0].replace(/^\d+\. /,''))}<br>${esc(w[1])}<br>У хвилі каналів: ${w[3]}`)})
+   .on('pointerleave',()=>{lit(null);hide()})
+   .on('click',e=>{if(moved)return;const m=last;if(!m)return;hide();const w=S.waves[m.k];days>20?PN.waves('Хвилі проти НАБУ і САП, '+dm(w[0]),{pid:8,side:0,day:w[0]}):PN.waves(w[1].replace(/\.$/,''),{pid:8,side:0,day:w[0],title:w[1]})});
+ };
+ const SMED=d3.median(D.seis.waves.flatMap(w=>w[4]));let SD=null,SF=0;const setSeis=(a,b)=>{const w=Math.min(S1,Math.max(SMIN,b-a));a=Math.max(0,Math.min(S1-w,a));SV=[a,a+w];drawSeis()};
+ const zoomSeis=(f,c)=>{const [a,b]=SV;if(c==null)c=f<1&&b-a>=S1?SMED:(a+b)/2; /* the first step in lands where the waves are densest */setSeis(c-(c-a)*f,c-(c-a)*f+Math.min(S1,Math.max(SMIN,(b-a)*f)))};
+ document.getElementById('seis-ctl').addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const z=q.dataset.z,[a,b]=SV,s=(b-a)/2;z=='in'?zoomSeis(.5):z=='out'?zoomSeis(2):z=='l'?setSeis(a-s,b-s):z=='r'?setSeis(a+s,b+s):setSeis(0,S1)});
+ /* drag moves the window, Ctrl + wheel (or a trackpad pinch) zooms at the pointer; a plain wheel still scrolls the page */
+ const sBox=document.getElementById('c-seis'),sW=()=>{const W=sBox.clientWidth;return W-(W<520?146:170)-14};
+ addEventListener('pointermove',e=>{if(!SD)return;if(!e.buttons){SD=null;return}const k=(SD.v[1]-SD.v[0])/sW(),a=SD.v[0]-(e.clientX-SD.x)*k;cancelAnimationFrame(SF);SF=requestAnimationFrame(()=>SD&&setSeis(a,a+SD.v[1]-SD.v[0]))});
+ ['pointerup','pointercancel'].forEach(t=>addEventListener(t,()=>{SD=null}));
+ sBox.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();const r=sBox.getBoundingClientRect(),W=r.width,l=(W<520?146:170)+6,q=Math.max(0,Math.min(1,(e.clientX-r.left-l)/sW()));zoomSeis(e.deltaY<0?.8:1.25,SV[0]+q*(SV[1]-SV[0]))},{passive:false});
+ reg('c-seis',drawSeis);
 
 
  /* narratives */
@@ -691,22 +713,6 @@ fetch('data.json').then(r=>r.json()).then(D=>{
  /* bot networks per day */
  PN.nodes(D.bot_nodes);
  const BN=['А','Б','В','Г','Д'],BC={'А':'--s1','Б':'--s2','В':'--s3','Г':'--s5','Д':'--s6'},BP=BN.filter(k=>D.bot_nodes.some(n=>n.net===k));
- const netBars=(id,S,from,to,topics)=>()=>{
-  const svg=d3.select('#'+id),W=svg.node().clientWidth,H=240,m={t:12,r:8,b:28,l:40},sum=d=>d[1]+d[2]+d[3]+d[4]+d[5];svg.attr('height',H).selectAll('*').remove();
-  const P=d3.timeParse('%Y-%m-%d'),x=d3.scaleTime([P(from),P(to)],[m.l,W-m.r]),day=x(d3.timeDay.offset(P(from),1))-x(P(from)),bw=Math.max(1.5,day-1);
-  const y=d3.scaleLinear([0,d3.max(S,sum)],[H-m.b,m.t]).nice();
-  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(4)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y).attr('y2',y);
-  svg.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x',m.l-6).attr('y',d=>y(d)+4).attr('text-anchor','end').text(d=>d);
-  const MN=['лип','серп','вер','жовт','лист','груд'];
-  svg.append('g').selectAll('text').data(d3.timeMonths(P(from),P(to))).join('text').attr('x',d=>x(d)+2).attr('y',H-8).text(d=>MN[d.getMonth()-6]);
-  const g=svg.selectAll('g.d').data(S).join('g');
-  g.selectAll('rect').data(d=>{let a=0;return [1,2,3,4,5].map(k=>{const r=[d[0],a,a+d[k],k-1];a+=d[k];return r}).filter(r=>r[2]>r[1])}).join('rect')
-   .attr('x',d=>x(P(d[0]))).attr('width',bw).attr('y',d=>y(d[2])).attr('height',d=>Math.max(1,y(d[1])-y(d[2])-(d[1]?1:0))).attr('rx',1).attr('fill',d=>`var(${BC[BN[d[3]]]})`);
-  g.append('rect').attr('x',d=>x(P(d[0]))-.5).attr('width',day).attr('y',m.t).attr('height',H-m.b-m.t).attr('fill','transparent')
-   .on('mousemove',(e,d)=>show(e,`<b>${dm(d[0])}</b><br>`+[1,2,3,4,5].filter(k=>d[k]).map(k=>`мережа ${BN[k-1]}: ${d[k]}`+(topics&&d[k+5]?` — ${d[k+5]}`:'')).join('<br>'))).on('mouseleave',hide).call(clk,(e,d)=>PN.net('Коментарі мереж, '+dm(d[0])+(topics?'':' (під дописами про НАБУ і СБУ)'),{day:d[0],bit:topics?1:2}),1);
-  svg.append('line').attr('class','base').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(0)).attr('y2',y(0));
- };
- reg('c-botwaves',netBars('c-botwaves',D.bot_waves,'2026-07-01','2026-12-31',true));
 
  reg('c-bottopics',()=>{
   const R=D.bot_topics,svg=d3.select('#c-bottopics'),W=svg.node().clientWidth,m={t:6,r:14,b:26,l:8},GH=30,RH=40;
