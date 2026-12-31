@@ -1,0 +1,915 @@
+﻿body,what,sample,post_or_comment_url,post_id,coded_on,human_relevant,human_sentiment,human_relay,human_ctype,human_about,human_post_stance,model_relevant,model_sentiment,model_relay,model_ctype,model_about,model_post_stance,model_tone_on_charts
+НАБУ і САП,коментар,складні випадки,https://t.me/times_ukraina/78273?comment=7094877,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/huyovy_kharkiv/219174?comment=1700154,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/truexanewsua/148730?comment=12210845,,2026-12-16,,negative,,meaningful,1,agree,,,,ritual,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/ukrnews_radar/46677?comment=2521562,,2026-12-16,,,,flame,,,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/2027743529/35833?comment=2185115,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/insiderukr/139743?comment=12484060,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/mosiychuk72/54560?comment=595981,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/u_now/205441?comment=4533198,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,складні випадки,https://t.me/insiderukr/129897?comment=11706245,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/1942204292/40122?comment=3259639,,2026-12-17,,positive,,meaningful,1,doubt,,mixed,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/novynu_ukraina/79838?comment=2677087,,2026-12-17,,positive,,meaningful,1,doubt,,mixed,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/ssternenko/63240?comment=12949166,,2026-12-17,,,,meaningful,0,none,,neutral,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/2060414600/39727?comment=1449882,,2026-12-17,,mixed,,meaningful,1,agree,,neutral,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/2060414600/41176?comment=1507304,,2026-12-17,,,,meaningful,0,agree,,neutral,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/times_ukraina/78002?comment=7065657,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/times_ukraina/77812?comment=7041213,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/2060414600/41711?comment=1526477,,2026-12-17,,positive,,meaningful,1,agree,,positive,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/hyevuy_dnepr/101160?comment=3201913,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/truexanewsua/147961?comment=12102468,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/insiderukr/133898?comment=11994174,,2026-12-17,,positive,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/2060414600/39899?comment=1456449,,2026-12-17,,,,meaningful,0,none,,mixed,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/1942204292/36736?comment=3139396,,2026-12-17,,,,ritual,,,,neutral,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/ssternenko/66448?comment=13393570,,2026-12-17,,positive,,meaningful,1,doubt,,positive,,meaningful,1,agree,
+НАБУ і САП,коментар,складні випадки,https://t.me/ssternenko/63333?comment=12958996,,2026-12-17,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/2060414600/41452?comment=1516786,,2026-12-17,,,,ritual,,,,,,ritual,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/lebigaa/3611?comment=2365202,,2026-12-17,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/1942204292/39967?comment=3253220,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/1438194508/26512?comment=5939076,,2026-12-17,,,,ritual,,,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/truexanewsua/148931?comment=12235850,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/insiderukr/133754?comment=11977852,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,складні випадки,https://t.me/novynu_ukraina/79786?comment=2670099,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/1942204292/39588?comment=3239212,,2026-12-17,,mixed,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,складні випадки,https://t.me/ukrnews_radar/49344?comment=2743965,,2026-12-17,,positive,,meaningful,1,doubt,,mixed,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/insiderukr/131471?comment=11810134,,2026-12-17,,positive,,meaningful,1,agree,,mixed,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/times_ukraina/78065?comment=7071933,,2026-12-17,,positive,,meaningful,1,doubt,,mixed,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/times_ukraina/73205?comment=6403331,,2026-12-17,,positive,,meaningful,1,doubt,,neutral,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/ukraina_novosti/120305?comment=12286176,,2026-12-17,,positive,,meaningful,1,doubt,,neutral,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/c/1402499671/73508?comment=3294739,,2026-12-17,,,,meaningful,0,none,,neutral,,meaningful,1,none,
+НАБУ і САП,коментар,складні випадки,https://t.me/u_now/218903?comment=4847463,,2026-12-17,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,складні випадки,https://t.me/bayranews/96756?comment=195595,,2026-12-17,,positive,,meaningful,1,agree,,positive,,meaningful,1,agree,
+НАБУ і САП,коментар,складні випадки,https://t.me/u_now/211318?comment=4671506,,2026-12-17,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/tgsn_ua/125046?comment=4110611,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/139341?comment=12450740,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62568?comment=12835311,,2026-12-16,,neutral,,meaningful,1,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/40004?comment=1462049,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/hyevuy_dnepr/101160?comment=3199118,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/oko_ua/104226?comment=1991800,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/72165?comment=6259013,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2027743529/35850?comment=2185804,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/40600?comment=1484023,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73175?comment=6399181,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73771?comment=6479957,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/kyiv_golovne/110471?comment=3172961,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62825?comment=12875012,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/140144?comment=12515639,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/66475?comment=13397346,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/131463?comment=11809382,,2026-12-16,,negative,,meaningful,1,none,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/uaonlii/136076?comment=9674173,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/41471?comment=1517536,,2026-12-16,,negative,,meaningful,1,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/148607?comment=12196656,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/133041?comment=11927278,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/65701?comment=13304551,,2026-12-16,,negative,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/139743?comment=12483525,,2026-12-16,,positive,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/66687?comment=13420082,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/63499?comment=12982939,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/134034?comment=12008331,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/u_now/218749?comment=4844727,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/36042?comment=3120293,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/oko_ua/105304?comment=2157887,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/smolii_ukraine/162702?comment=11958,,2026-12-16,,positive,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/66039?comment=13343386,,2026-12-16,,negative,,meaningful,1,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/39167?comment=1431572,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/71562?comment=6170727,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77812?comment=7041258,,2026-12-16,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/39783?comment=3245024,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/40383?comment=1476612,,2026-12-16,,negative,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/136351?comment=12208555,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1204676204/56768?comment=2602334,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62626?comment=12847076,,2026-12-16,,mixed,,meaningful,1,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/147415?comment=12027805,,2026-12-16,,,,meaningful,0,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1438194508/29308?comment=6042211,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/139339?comment=12450410,,2026-12-16,,negative,,meaningful,1,agree,,neutral,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/novynu_ukraina/78106?comment=2488918,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/zahid_golovne_ua/93847?comment=2578662,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/42744?comment=1563662,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1204676204/55057?comment=2493148,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/66834?comment=13436325,,2026-12-16,,,,meaningful,0,agree,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73172?comment=6398846,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/novynu_ukraina/75473?comment=2254781,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62531?comment=12829263,,2026-12-16,,neutral,,meaningful,1,none,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/144747?comment=11653676,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/47530?comment=1721011,,2026-12-16,,positive,,meaningful,1,doubt,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1731636769/64331?comment=7293133,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/149178?comment=12255677,,2026-12-16,,,,meaningful,0,none,,,,spam,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62626?comment=12848385,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73205?comment=6403313,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/138765?comment=12408355,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73305?comment=6420760,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/138693?comment=12402809,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/39030?comment=1426591,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62542?comment=12840567,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/63315?comment=12957621,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/131947?comment=11848463,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/137905?comment=12339979,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/148363?comment=12167844,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/63234?comment=12947336,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ukrinformator/97176?comment=2253992,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/uaonlii/137878?comment=9742240,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ukrnews_radar/46677?comment=2521551,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/39892?comment=1455814,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/45310?comment=1657301,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/76950?comment=6951041,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/62362?comment=12804140,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/kyiv_golovne/87629?comment=2515930,,2026-12-16,,,,flame,,,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexakyiv/98004?comment=4092925,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/upg_official/70554?comment=218181,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/71973?comment=6236409,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/upg_official/70425?comment=215825,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/39471?comment=3235443,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/39897?comment=1458559,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/u_now/206094?comment=4556284,,2026-12-16,,,,ritual,,,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/65670?comment=13304591,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1872012673/35401?comment=1653308,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/46102?comment=1680266,,2026-12-16,,negative,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/u_now/217751?comment=4824815,,2026-12-16,,positive,,meaningful,1,doubt,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/39192?comment=3222803,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/ukraina_novosti/120146?comment=12275100,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/bayranews/96753?comment=195538,,2026-12-16,,mixed,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/75792?comment=6774228,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/39319?comment=3230629,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/kiev_levyy_bereg/90308?comment=6437471,,2026-12-16,,positive,,meaningful,1,agree,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77193?comment=6970177,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73305?comment=6419958,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/137895?comment=12338837,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/hyevuy_dnepr/101160?comment=3199352,,2026-12-16,,,,meaningful,0,none,,,,ritual,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/36762?comment=3140169,,2026-12-16,,,,flame,,,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/63499?comment=12983410,,2026-12-16,,,,flame,,,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1402499671/76814?comment=3414371,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/75223?comment=6707925,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73746?comment=6476688,,2026-12-16,,neutral,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/140390?comment=12532731,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77260?comment=6980356,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/148730?comment=12210812,,2026-12-16,,positive,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/uaonlii/135722?comment=9656308,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1402499671/73757?comment=3301975,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/tch_channel/235518?comment=579304,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/138392?comment=12380502,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1438194508/26512?comment=5939413,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/uaonlii/135851?comment=9663775,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/76443?comment=6870092,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/mandarinmedia_news/36479?comment=1763371,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/149971?comment=12370004,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/41497?comment=1519437,,2026-12-16,,positive,,meaningful,1,doubt,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/44494?comment=1627317,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/47185?comment=1712233,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/136682?comment=12238858,,2026-12-16,,negative,,meaningful,1,none,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/73305?comment=6419657,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/u_now/218480?comment=4839244,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1438194508/25898?comment=5918869,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/138387?comment=12380455,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/65778?comment=13314802,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ukraina_novosti/119938?comment=12258887,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/148612?comment=12202738,,2026-12-16,,positive,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/136704?comment=12240923,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/131466?comment=11811688,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/45486?comment=1662465,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/40323?comment=1474577,,2026-12-16,,,,ritual,,,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/47759?comment=1726594,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1731636769/70014?comment=7675866,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/130982?comment=11768441,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/133754?comment=11977863,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/40018?comment=3254838,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/41897?comment=1531775,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/40718?comment=3287209,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/39927?comment=1457544,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/147903?comment=12096885,,2026-12-16,,neutral,,meaningful,1,agree,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/70973?comment=6071497,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/novynu_ukraina/75171?comment=2232782,,2026-12-16,,mixed,,meaningful,1,agree,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/oko_ua/101949?comment=1579525,,2026-12-16,,neutral,,meaningful,1,agree,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/37244?comment=3154330,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/37216?comment=3153710,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/39256?comment=3230150,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1731636769/66270?comment=7439261,,2026-12-16,,positive,,meaningful,1,doubt,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/133109?comment=11931253,,2026-12-16,,,,ritual,,,,,,ritual,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1204676204/55057?comment=2493068,,2026-12-16,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1438194508/25898?comment=5918327,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/oko_ua/104307?comment=2006132,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/63240?comment=12948051,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/76116?comment=6821806,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/kiev_levyy_bereg/90232?comment=6429952,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1402499671/75467?comment=3370064,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/48615?comment=1749872,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2027743529/35911?comment=2190511,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/65110?comment=13226372,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/63649?comment=13010879,,2026-12-17,,,,ritual,,,,,,ritual,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/139175?comment=12438268,,2026-12-17,,positive,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77527?comment=7013655,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/supernova_plus/62898?comment=4331453,,2026-12-17,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1438194508/27626?comment=5983173,,2026-12-17,,positive,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/38330?comment=3193007,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/hyevuy_dnepr/101160?comment=3204683,,2026-12-17,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/oko_ua/103429?comment=1834333,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/36193?comment=1308806,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/75841?comment=6779831,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/66687?comment=13419740,,2026-12-17,,mixed,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/76421?comment=6867115,,2026-12-17,,,,ritual,,,,,,ritual,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/hyevuy_dnepr/101160?comment=3199435,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77093?comment=6955998,,2026-12-17,,,,ritual,,,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2027743529/35899?comment=2189378,,2026-12-17,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/133202?comment=11941554,,2026-12-17,,mixed,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77066?comment=6959159,,2026-12-17,,mixed,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/ssternenko/65909?comment=13331136,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/times_ukraina/77085?comment=6954672,,2026-12-17,,positive,,meaningful,1,doubt,,positive,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1402499671/73697?comment=3299763,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/u_now/209651?comment=4629557,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/147130?comment=11988914,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/smolii_ukraine/184793?comment=283928,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/insiderukr/133109?comment=11930583,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/149347?comment=12283879,,2026-12-17,,positive,,meaningful,1,doubt,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1400569744/134125?comment=305099,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/uaonlii/132579?comment=9508397,,2026-12-17,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/39812?comment=3246682,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2060414600/44891?comment=1642312,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/novynu_ukraina/75473?comment=2254674,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1942204292/36762?comment=3140123,,2026-12-17,,,,meaningful,0,doubt,,negative,,meaningful,1,doubt,
+НАБУ і САП,коментар,випадкова,https://t.me/c/1438194508/29186?comment=6038820,,2026-12-17,,,,meaningful,0,none,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/c/2027743529/35911?comment=2190224,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+НАБУ і САП,коментар,випадкова,https://t.me/supernova_plus/62987?comment=4339012,,2026-12-17,,,,flame,,,,,,flame,0,,
+НАБУ і САП,коментар,випадкова,https://t.me/upg_official/71343?comment=228450,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+НАБУ і САП,коментар,випадкова,https://t.me/truexanewsua/148802?comment=12218025,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,doubt,
+НАБУ і САП,допис,складні випадки,https://t.me/truexanewsua/144908,45493,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/tch_channel/223476,49124,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/upg_official/69629,49487,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/tch_channel/227182,49108,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/c/2059151819/16943,50584,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/u_now/219716,47146,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/tch_channel/223518,49122,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/uanova/100670,49576,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/lachentyt/65346,46107,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/tch_channel/222947,49126,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,складні випадки,https://t.me/c/2060414600/47618,48115,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/c/1942204292/39678,47686,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/ukraina_novosti/119581,47420,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/ukr_2025_ru/333616,51116,2026-12-14,1,neutral,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/uaonlii/136971,46708,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/mosiychuk72/55362,49812,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/truexadnepr/103703,50726,2026-12-14,1,mixed,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/voynareal/147017,46491,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/c/1731636769/70849,48700,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/truexanewsua/149347,45404,2026-12-14,1,neutral,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/insiderukr/130337,45935,2026-12-14,1,mixed,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/times_ukraina/77123,45554,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/voynareal/146317,46537,2026-12-14,1,mixed,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/voynareal/147317,46467,2026-12-14,1,negative,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/antikor/123700,50349,2026-12-14,1,neutral,,,,,1,mixed,both,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/ukraina_novosti/119249,47269,2026-12-14,1,negative,,,,,1,mixed,defend,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/novynu_ukraina/76493,46916,2026-12-14,1,negative,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/antikor/121283,50411,2026-12-14,1,neutral,,,,,1,mixed,both,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/c/1942204292/39285,47719,2026-12-14,1,mixed,,,,,1,mixed,both,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/antikor/131434,50196,2026-12-14,1,mixed,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/voynareal/147397,46461,2026-12-14,1,mixed,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/c/2060414600/46234,48155,2026-12-14,1,mixed,,,,,1,mixed,action,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/insiderukr/139214,45774,2026-12-14,1,mixed,,,,,1,mixed,defend,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/tgsn_ua/125926,47892,2026-12-14,1,mixed,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/antikor/130530,50210,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/c/1248149892/80720,46303,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/voynareal/146340,46535,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/c/2060414600/41922,48223,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/tgsn_ua/125764,47898,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/ukr_2025_ru/349363,51018,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/uniannet/199500,49198,2026-12-14,1,neutral,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/c/1438194508/29435,48882,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,складні випадки,https://t.me/c/1248149892/78671,46330,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/c/2060414600/40517,48270,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/c/1438194508/27429,48905,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/mosiychuk72/52201,50052,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,складні випадки,https://t.me/c/1872012673/35401,49259,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/ukr_2025_ru/333565,51118,2026-12-14,1,neutral,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/lachentyt/67804,46052,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/ssternenko/65770,48610,2026-12-14,1,neutral,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/c/2060414600/37195,48319,2026-12-14,1,neutral,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/lachentyt/67929,46046,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/novynu_ukraina/75923,46935,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/ssternenko/63257,48641,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/c/1278252976/107036,50713,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/smolii_ukraine/153598,49690,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/ukraina_novosti/118693,47310,2026-12-14,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,складні випадки,https://t.me/lachentyt/66808,46071,2026-12-14,1,neutral,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/c/2060414600/41341,48242,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/uaonlii/136975,46839,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/smolii_ukraine/183544,49640,2026-12-14,1,positive,,,,,1,neutral,defend,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/c/1438671515/87528,48043,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1731636769/69839,48738,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/40170,47641,2026-12-14,1,neutral,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/ukr_2025_ru/334598,51102,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/uaonlii/129633,46854,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/voynareal/147307,46470,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/mosiychuk72/53808,49911,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/c/2059151819/18621,50558,2026-12-14,1,neutral,,,,,1,neutral,defend,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/mosiychuk72/55217,49826,2026-12-14,0,,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/kievreal1/142201,46390,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/shv_ukr/20335,49009,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1248149892/83217,46184,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1731636769/70871,48698,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1731636769/63095,48789,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/c/1248149892/79031,46361,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/c/1402499671/73691,49617,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/u_now/219899,46991,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/uniannet/208785,49134,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/ukr_2025_ru/326311,51183,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/insiderukr/131324,45927,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/39651,47691,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/mosiychuk72/53512,49952,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/novini_ukrtg/93583,47473,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/mosiychuk72/53047,49997,2026-12-14,1,neutral,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/ukraina_novosti/119449,47252,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/ssternenko/63686,48685,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/c/1438194508/25898,48922,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/34205,47803,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/kievreal1/141338,46432,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/antikor/128926,50260,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/35921,47798,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/uaonlii/127764,46827,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/ukraina_novosti/113795,47437,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/ukr_2025_ru/328997,51155,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/truexanewsua/149479,45398,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/operativnozsu/225443,50916,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/novini_ukrtg/92366,47524,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/insiderukr/130613,45966,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/novynu_ukraina/76118,46926,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/voynareal/147350,46465,2026-12-14,1,mixed,,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/smolii_ukraine/156846,49699,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/upg_official/73455,49427,2026-12-14,1,neutral,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/u_now/218018,47030,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/40403,47630,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/insiderukr/139257,45772,2026-12-14,1,mixed,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1248149892/83087,46207,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/insiderukr/133761,45881,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/u_now/211173,47161,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/insiderukr/135768,45995,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/operativnozsu/218711,50951,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/antikor/116420,50448,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1248149892/83419,46157,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/ukraina_novosti/118609,47317,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/shv_ukr/24667,48966,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/times_ukraina/77172,45551,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/ukrinformator/97339,50606,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/kievreal1/144098,46377,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/uaonlii/132589,46773,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/truexakyiv/98004,48492,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/39762,47678,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1400569744/134083,48827,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/mosiychuk72/54104,49901,2026-12-14,0,,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/ssternenko/63499,48677,2026-12-14,0,,,,,,1,neutral,defend,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/times_ukraina/71562,45663,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/antikor/131529,50193,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/1872012673/35001,49264,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/odessa_infonews/104603,48469,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/c/2060414600/37233,48382,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/39640,47697,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1438194508/26298,48929,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/times_ukraina/70127,45677,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/times_ukraina/72737,45645,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1248149892/80928,46292,2026-12-14,1,mixed,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/tgsn_ua/124305,47933,2026-12-14,1,neutral,,,,,1,neutral,other,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/truexakharkiv/106373,49416,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/insiderukr/139938,45737,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/shv_ukr/25393,48963,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/antikor/117298,50520,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/ukr_2025_ru/327374,51158,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/novini_ukrtg/93757,47463,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/u_now/219723,46993,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/2060414600/40986,48263,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/tgsn_ua/126109,47884,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/kievreal1/144709,46369,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/mosiychuk72/55455,49799,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/operativnozsu/221118,50931,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/rezident_ua/31113,48521,2026-12-14,1,mixed,,,,,1,neutral,both,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/kyiv_golovne/110773,50133,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/c/1248149892/82807,46236,2026-12-14,1,negative,,,,,1,negative,,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/1942204292/39902,47664,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,допис,випадкова,https://t.me/c/2027743529/36336,49303,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/lachentyt/67394,46063,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/huyovy_kharkiv/219174,50543,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/u_now/205293,47193,2026-12-14,0,,,,,,0,,,,,,
+НАБУ і САП,допис,випадкова,https://t.me/novynu_ukraina/75140,46948,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+НАБУ і САП,допис,випадкова,https://t.me/mandarinmedia_news/34742,49352,2026-12-14,1,neutral,,,,,1,neutral,action,,,,neutral
+НАБУ і САП,допис,випадкова,https://t.me/truexadnepr/102232,50739,2026-12-14,1,negative,,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/upg_official/73455,49427,2026-12-18,,,other,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1248149892/83419,46157,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1248149892/80928,46292,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/truexakharkiv/106373,49416,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/tgsn_ua/126109,47884,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/rezident_ua/31113,48521,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/146317,46537,2026-12-18,,,accuse,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/146052,46549,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/shv_ukr/26397,48958,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/rezident_ua/31134,48517,2026-12-18,,,other,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1731636769/70031,48774,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1942204292/37172,47774,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/123243,50365,2026-12-18,,,action,,,,1,neutral,both,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukr_2025_ru/348814,51020,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/129450,50238,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ssternenko/66233,48599,2026-12-18,,,accuse,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/128038,50287,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/147478,46457,2026-12-18,,,both,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/u_now/218018,47030,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/u_now/211173,47161,2026-12-18,,,action,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/operativnozsu/218711,50951,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/116420,50448,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/shv_ukr/24667,48966,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukrinformator/97339,50606,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/insiderukr/139257,45772,2026-12-18,,,both,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/insiderukr/133761,45881,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/54104,49901,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ssternenko/63499,48677,2026-12-18,,,other,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/tgsn_ua/124305,47933,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/truexadnepr/102232,50739,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1942204292/39902,47664,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/130530,50210,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1248149892/80720,46303,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/146340,46535,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/2060414600/41922,48223,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/tgsn_ua/125764,47898,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/uniannet/199500,49198,2026-12-18,,,other,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1438194508/29435,48882,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/2060414600/40517,48270,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1438194508/27429,48905,2026-12-18,,,action,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/52201,50052,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/uanova/106998,49511,2026-12-18,,,action,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1248149892/83533,46145,2026-12-18,,,action,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukr_2025_ru/335788,51080,2026-12-18,,,other,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/tgsn_ua/118834,47971,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1438671515/88265,48034,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/insiderukr/133883,45874,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukraina_novosti/119275,47424,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukraina_novosti/119249,47269,2026-12-18,,,accuse,,,,1,mixed,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/2060414600/46314,48150,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukr_2025_ru/335556,51092,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/lvivych_news/74980,50166,2026-12-18,,,defend,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/2060414600/41300,48352,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukrbavovna/29458,48873,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/tgsn_ua/122124,47950,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukrnews_radar/48391,48424,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/2060414600/36193,48368,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/smolii_ukraine/162715,49670,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/insiderukr/130648,45932,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukraina_novosti/116494,47369,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/122315,50384,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/140994,46617,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/rezident_ua/31111,48522,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/uanova/107405,49506,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/51900,50059,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/146775,46514,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/mandarinmedia_news/34703,49353,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/54970,49854,2026-12-18,,,other,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/u_now/213820,47053,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/antikor/124210,50330,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/smolii_ukraine/162746,49667,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/2059151819/18611,50559,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukraina_novosti/116527,47360,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/insiderukr/138073,45825,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/c/1942204292/37192,47769,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/ukrinformator/97906,50600,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/uaonlii/135869,46744,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/novini_ukrtg/92794,47508,2026-12-18,,,accuse,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,складні випадки,https://t.me/voynareal/143244,46588,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/2060414600/41341,48242,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/smolii_ukraine/183544,49640,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/1438671515/87528,48043,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/2059151819/18621,50558,2026-12-18,,,action,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/mosiychuk72/55217,49826,2026-12-18,,,action,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/kievreal1/142201,46390,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/shv_ukr/20335,49009,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/1402499671/73691,49617,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/uniannet/208785,49134,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/insiderukr/131324,45927,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/1438194508/25898,48922,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/antikor/128926,50260,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/1942204292/35921,47798,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/ukraina_novosti/113795,47437,2026-12-18,,,action,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/ukr_2025_ru/328997,51155,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/operativnozsu/225443,50916,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/insiderukr/130613,45966,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/novynu_ukraina/76118,46926,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/voynareal/147350,46465,2026-12-18,,,accuse,,,,1,mixed,accuse,,,,negative
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/smolii_ukraine/156846,49699,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/1402499671/73859,49594,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/anonymousforan/76230,50832,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/uanova/106928,49553,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/antikor/130921,50201,2026-12-18,,,action,,,,1,neutral,other,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/uanova/103281,49531,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+НАБУ і САП,переказ звинувачень,випадкова,https://t.me/c/2344248634/27592,49777,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,коментар,складні випадки,https://t.me/times_ukraina/76875?comment=6929304,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,складні випадки,https://t.me/tch_channel/223891?comment=469409,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,складні випадки,https://t.me/truexanewsua/149178?comment=12258508,,2026-12-16,,negative,,meaningful,1,doubt,,,,meaningful,0,agree,
+СБУ,коментар,складні випадки,https://t.me/insiderukr/129019?comment=11616666,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,складні випадки,https://t.me/smolii_ukraine/178131?comment=192656,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,складні випадки,https://t.me/kiev_levyy_bereg/84745?comment=6131170,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,складні випадки,https://t.me/truexanewsua/147961?comment=12100851,,2026-12-16,,negative,,meaningful,1,agree,,mixed,,meaningful,1,agree,
+СБУ,коментар,складні випадки,https://t.me/ssternenko/63167?comment=12937422,,2026-12-16,,mixed,,meaningful,1,agree,,mixed,,meaningful,1,none,
+СБУ,коментар,складні випадки,https://t.me/huyovy_kharkiv/214452?comment=1652247,,2026-12-16,,negative,,meaningful,1,doubt,,neutral,,meaningful,1,doubt,
+СБУ,коментар,складні випадки,https://t.me/uaonlii/135734?comment=9656578,,2026-12-16,,neutral,,meaningful,1,agree,,neutral,,meaningful,1,agree,
+СБУ,коментар,складні випадки,https://t.me/times_ukraina/76167?comment=6836531,,2026-12-16,,neutral,,meaningful,1,agree,,positive,,meaningful,1,agree,
+СБУ,коментар,складні випадки,https://t.me/c/1438194508/26776?comment=5950015,,2026-12-16,,,,meaningful,0,none,,positive,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/insiderukr/130077?comment=11699144,,2026-12-16,,,,ritual,,,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/ssternenko/63145?comment=12935891,,2026-12-16,,,,flame,,,,,,spam,0,,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/77386?comment=6991952,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/148493?comment=12184640,,2026-12-16,,,,meaningful,0,none,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/insiderukr/129091?comment=11620890,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/ssternenko/63213?comment=12944876,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/insiderukr/127916?comment=11518541,,2026-12-16,,mixed,,meaningful,1,doubt,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/truexakharkiv/97571?comment=2838047,,2026-12-16,,,,meaningful,0,none,,neutral,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76875?comment=6929047,,2026-12-16,,,,meaningful,0,none,,positive,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/hyevuy_dnepr/100480?comment=3145355,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/insiderukr/137763?comment=12324428,,2026-12-16,,mixed,,meaningful,1,agree,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46855?comment=1704768,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76705?comment=6908178,,2026-12-16,,negative,,meaningful,1,doubt,,,,meaningful,0,doubt,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/147954?comment=12100706,,2026-12-16,,,,ritual,,,,,,ritual,0,,
+СБУ,коментар,випадкова,https://t.me/huyovy_kharkiv/212523?comment=1618383,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/u_now/205564?comment=4536213,,2026-12-16,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/insiderukr/133421?comment=11957802,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/c/2027743529/38101?comment=2325958,,2026-12-16,,negative,,meaningful,1,agree,,,,spam,0,,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/78639?comment=5917642,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/74687?comment=6617829,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/ssternenko/63129?comment=12932099,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76875?comment=6929400,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/146147?comment=11852695,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/oko_ua/100429?comment=1352286,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76564?comment=6889940,,2026-12-16,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/c/1942204292/40275?comment=3266227,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/1872012673/34238?comment=1545503,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/oko_ua/101812?comment=1640479,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/zahid_golovne_ua/79707?comment=2128319,,2026-12-16,,,,meaningful,0,none,,,,meaningful,0,doubt,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/37282?comment=1360197,,2026-12-16,,positive,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/insiderukr/137756?comment=12328714,,2026-12-16,,negative,,meaningful,1,agree,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/71675?comment=6183163,,2026-12-16,,,,meaningful,0,none,,neutral,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/90084?comment=6423880,,2026-12-16,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/smolii_ukraine/178791?comment=205487,,2026-12-16,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/149922?comment=12379416,,2026-12-16,,,,ritual,,,,,,ritual,0,,
+СБУ,коментар,випадкова,https://t.me/oko_ua/100007?comment=1274009,,2026-12-17,,,,ritual,,,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/1942204292/39286?comment=3227611,,2026-12-17,,,,ritual,,,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/148109?comment=12122295,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/insiderukr/138392?comment=12380480,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/novynu_ukraina/79108?comment=2598060,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/insiderukr/132811?comment=11911213,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/89104?comment=6364189,,2026-12-17,,negative,,meaningful,1,doubt,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/1438194508/28967?comment=6030627,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/1204676204/55439?comment=2515526,,2026-12-17,,,,flame,,,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46886?comment=1706608,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/u_now/218065?comment=4831087,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/smolii_ukraine/172584?comment=120638,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/insiderukr/137946?comment=12343769,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/74121?comment=6524287,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/mosiychuk72/54820?comment=599417,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/c/1402499671/70998?comment=3189454,,2026-12-17,,,,meaningful,0,none,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/u_now/215362?comment=4768816,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/u_now/211323?comment=4671243,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/c/2027743529/34346?comment=2115632,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/1942204292/39864?comment=3249603,,2026-12-17,,positive,,meaningful,1,agree,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/uaonlii/134236?comment=9579417,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/novynu_ukraina/79417?comment=2624708,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46729?comment=1700056,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/72616?comment=5524955,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/70542?comment=6018314,,2026-12-17,,positive,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/c/1438194508/29145?comment=6038517,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/77386?comment=6991913,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/146347?comment=11877810,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/insiderukr/136814?comment=12253884,,2026-12-17,,,,meaningful,0,none,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/tch_channel/223564?comment=461757,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/89104?comment=6365013,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/c/1402499671/71254?comment=3202980,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/insiderukr/128016?comment=11526130,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/insiderukr/138649?comment=12399789,,2026-12-17,,,,meaningful,0,none,,positive,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/upg_official/73290?comment=254275,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46552?comment=1693751,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/ssternenko/65928?comment=13333969,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/insiderukr/136557?comment=12250569,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/ssternenko/60711?comment=12545841,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46292?comment=1686991,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/uaonlii/137318?comment=9728831,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/truexakyiv/94658?comment=4031375,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/90084?comment=6423263,,2026-12-17,,,,flame,,,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/oko_ua/104332?comment=2011240,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,doubt,
+СБУ,коментар,випадкова,https://t.me/hyevuy_dnepr/100969?comment=3178589,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/smolii_ukraine/179256?comment=212230,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46889?comment=1706083,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/oko_ua/99979?comment=1268670,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/oko_ua/101588?comment=1528240,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/c/1942204292/39103?comment=3218734,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/150237?comment=12411879,,2026-12-17,,,,ritual,,,,,,ritual,0,,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/78072?comment=7077208,,2026-12-17,,,,ritual,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/u_now/220438?comment=4878548,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/143730?comment=11507713,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/insiderukr/128884?comment=11599432,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/148577?comment=12192701,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/ssternenko/63145?comment=12935447,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/u_now/213873?comment=4731669,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/tch_channel/224309?comment=477159,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/uaonlii/136113?comment=9676309,,2026-12-17,,neutral,,meaningful,1,agree,,,,meaningful,0,agree,
+СБУ,коментар,випадкова,https://t.me/oko_ua/104174?comment=1985108,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76097?comment=6819332,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/78374?comment=5911083,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/46062?comment=1678798,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,doubt,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/144425?comment=11606876,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/u_now/218898?comment=4847189,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/148435?comment=12205772,,2026-12-17,,,,flame,,,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/c/1400569744/134523?comment=307210,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/insiderukr/138267?comment=12370038,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/mandarinmedia_news/34276?comment=1691710,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/147878?comment=12092335,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/tgsn_ua/120822?comment=4013337,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76497?comment=6879657,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/truexanewsua/148493?comment=12183598,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/oko_ua/100964?comment=1443133,,2026-12-17,,negative,,meaningful,1,doubt,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/c/1942204292/36712?comment=3138095,,2026-12-17,,,,meaningful,0,none,,negative,,meaningful,1,none,
+СБУ,коментар,випадкова,https://t.me/c/2060414600/40300?comment=1474764,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,agree,
+СБУ,коментар,випадкова,https://t.me/kiev_levyy_bereg/78523?comment=5915020,,2026-12-17,,negative,,meaningful,1,agree,,negative,,meaningful,1,doubt,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/76538?comment=6885558,,2026-12-17,,,,flame,,,,,,flame,0,,
+СБУ,коментар,випадкова,https://t.me/times_ukraina/77260?comment=6977750,,2026-12-17,,,,meaningful,0,none,,,,meaningful,0,none,
+СБУ,допис,складні випадки,https://t.me/upg_official/74455,56996,2026-12-16,1,neutral,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/novynu_ukraina/78104,54590,2026-12-16,0,,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/operativnozsu/215759,59043,2026-12-16,0,,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/tgsn_ua/123555,55487,2026-12-16,0,,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/ukraina_novosti/118508,54988,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/c/1278252976/110600,58470,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/kyiv_golovne/109694,57773,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/ukr_2025_ru/346489,59148,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/ukr_2025_ru/350386,59109,2026-12-16,1,mixed,,,,,1,mixed,defend,,,,positive
+СБУ,допис,складні випадки,https://t.me/mandarinmedia_news/34298,56899,2026-12-16,1,positive,,,,,1,mixed,both,,,,neutral
+СБУ,допис,складні випадки,https://t.me/c/1248149892/83128,54056,2026-12-16,1,mixed,,,,,1,mixed,accuse,,,,negative
+СБУ,допис,складні випадки,https://t.me/upg_official/73749,57000,2026-12-16,1,positive,,,,,1,mixed,other,,,,neutral
+СБУ,допис,складні випадки,https://t.me/uanova/108558,57072,2026-12-16,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,складні випадки,https://t.me/smolii_ukraine/162392,57329,2026-12-16,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,складні випадки,https://t.me/ssternenko/60415,56060,2026-12-16,0,,,,,,1,neutral,other,,,,neutral
+СБУ,допис,складні випадки,https://t.me/c/1942204292/39783,55186,2026-12-16,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,складні випадки,https://t.me/uaonlii/132617,53434,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/u_now/219576,54623,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/times_ukraina/74101,53654,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/uaonlii/136867,53354,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/odessa_infonews/98528,55780,2026-12-17,1,neutral,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/lvivych_news/75671,57889,2026-12-17,1,neutral,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/ukr_2025_ru/320492,59353,2026-12-17,1,neutral,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/ukraina_novosti/116032,55020,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/kievreal1/142669,54189,2026-12-17,1,positive,,,,,1,mixed,defend,,,,positive
+СБУ,допис,складні випадки,https://t.me/tgsn_ua/120108,55423,2026-12-17,1,positive,,,,,1,mixed,both,,,,neutral
+СБУ,допис,складні випадки,https://t.me/c/1438194508/25704,56309,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,складні випадки,https://t.me/u_now/219891,54614,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,складні випадки,https://t.me/c/2783917373/69173,58768,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/tch_channel/223798,56574,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/tgsn_ua/125960,55453,2026-12-17,0,,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/tgsn_ua/118989,55510,2026-12-17,0,,,,,,0,,,,,,
+СБУ,допис,складні випадки,https://t.me/antikor/129852,57928,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/supernova_plus/62521,58689,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,складні випадки,https://t.me/c/2060414600/36681,55734,2026-12-17,1,neutral,,,,,1,mixed,action,,,,neutral
+СБУ,допис,складні випадки,https://t.me/k_dvizh/84853,57739,2026-12-17,1,neutral,,,,,1,mixed,other,,,,neutral
+СБУ,допис,складні випадки,https://t.me/upg_official/70948,57035,2026-12-17,1,neutral,,,,,1,neutral,both,,,,neutral
+СБУ,допис,складні випадки,https://t.me/uniannet/195114,56694,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,складні випадки,https://t.me/kyiv_golovne/72102,57811,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,складні випадки,https://t.me/ukraina_novosti/119114,54940,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/kievreal1/143709,54183,2026-12-16,0,,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/novini_ukrtg/87914,55122,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/antikor/122218,58079,2026-12-16,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/tgsn_ua/124527,55477,2026-12-16,0,,,,,,0,,,,,,
+СБУ,допис,випадкова,https://t.me/voynareal/146481,54328,2026-12-16,1,positive,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/ssternenko/60759,56053,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/mandarinmedia_news/36451,56881,2026-12-16,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/uaonlii/127948,53522,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/lachentyt/67313,53962,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/smolii_ukraine/153712,57352,2026-12-16,1,neutral,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/supernova_plus/62898,58687,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/voynareal/147136,54284,2026-12-16,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1942204292/39192,55226,2026-12-16,1,positive,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/uaonlii/132323,53439,2026-12-16,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/truexanewsua/143730,53833,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/ukrainenow/82781,58592,2026-12-16,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1402499671/75950,57220,2026-12-16,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/c/1400569744/134024,56108,2026-12-16,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/novini_ukrtg/87864,55125,2026-12-16,1,negative,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukr_2025_ru/331477,59275,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/ukrainenow/83865,58574,2026-12-16,1,negative,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukrainenow/83744,58581,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/mosiychuk72/52071,57715,2026-12-16,1,negative,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/ukrinformator/100505,58263,2026-12-16,1,mixed,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/operativnozsu/223455,58854,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/c/1438194508/30533,56218,2026-12-16,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/novynu_ukraina/75840,54552,2026-12-16,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/oko_ua/99620,55332,2026-12-16,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/shv_ukr/23297,56391,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/c/1400569744/134990,56095,2026-12-16,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/timofii_kucher/66675,59054,2026-12-16,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukr_2025_ru/332943,59263,2026-12-16,1,mixed,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/antikor/127567,57997,2026-12-16,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukrinformator/96243,58294,2026-12-16,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/lachentyt/70277,53904,2026-12-16,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/mosiychuk72/53221,57648,2026-12-16,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/2060414600/46957,55610,2026-12-16,1,negative,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/smolii_ukraine/151329,57369,2026-12-16,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/u_now/218506,54876,2026-12-16,0,,,,,,0,,,,,,
+СБУ,допис,випадкова,https://t.me/tgsn_ua/123137,55399,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/novynu_ukraina/76267,54545,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/novini_ukrtg/87868,55124,2026-12-17,1,negative,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/uniannet/201236,56645,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/uaonlii/136181,53380,2026-12-17,1,positive,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/novynu_ukraina/75916,54550,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukr_2025_ru/332942,59264,2026-12-17,1,negative,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/times_ukraina/77079,53585,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/smolii_ukraine/178127,57315,2026-12-17,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/u_now/218996,54640,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/truexakyiv/85338,55842,2026-12-17,1,neutral,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/uaonlii/136076,53385,2026-12-17,1,positive,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/kievreal1/139293,54212,2026-12-17,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/smolii_ukraine/152602,57360,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/voynareal/146838,54302,2026-12-17,1,positive,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/uaonlii/134792,53407,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/mosiychuk72/54867,57571,2026-12-17,1,neutral,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/operativnozsu/216462,58986,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/ukraina_novosti/114722,55038,2026-12-17,1,positive,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/times_ukraina/73909,53656,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/lvivych_news/78359,57826,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/ssternenko/65785,56017,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/kyiv_golovne/109722,57772,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/tch_channel/228139,56528,2026-12-17,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/mandarinmedia_news/34133,56904,2026-12-17,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/antikor/128865,57980,2026-12-17,1,negative,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukraina_novosti/116584,55012,2026-12-17,1,mixed,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/c/2060414600/47523,55596,2026-12-17,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/operativnozsu/227077,58780,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/c/2060414600/46890,55613,2026-12-17,1,mixed,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/u_now/205762,54839,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/supernova_plus/59211,58705,2026-12-17,0,,,,,,0,,,,,,
+СБУ,допис,випадкова,https://t.me/tch_channel/235850,56459,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/u_now/216218,54694,2026-12-17,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/uaonlii/137860,53329,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/nebo_raketa/36705,57203,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/insiderukr/137529,53325,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/voynareal/145948,54359,2026-12-17,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/c/1400569744/133972,56111,2026-12-17,1,negative,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1400569744/129646,56157,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/operativnozsu/219533,58936,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/ppo_novunu_ukraine/47312,56826,2026-12-17,1,mixed,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/lachentyt/65425,53998,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/war_monitor/43223,55982,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/voynareal/140815,54453,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/uaonlii/136774,53357,2026-12-17,1,mixed,,,,,0,,,,,,
+СБУ,допис,випадкова,https://t.me/kyivcityofficial/20768,58520,2026-12-17,0,,,,,,0,,,,,,
+СБУ,допис,випадкова,https://t.me/c/2060414600/46062,55653,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/uaonlii/136980,53349,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/c/2027743529/34346,56866,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/times_ukraina/72534,53671,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1248149892/82827,54086,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1402499671/71159,57268,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/truexakyiv/101748,59911,2026-12-17,1,neutral,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/c/2060414600/41558,55672,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/smolii_ukraine/178791,57304,2026-12-17,1,neutral,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/kievreal1/143011,54187,2026-12-17,1,mixed,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1942204292/38826,55235,2026-12-17,1,neutral,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/uaonlii/129509,53483,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/odessa_infonews/92037,55797,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/kyiv_golovne/84318,57795,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/mosiychuk72/54820,57577,2026-12-17,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/bayranews/93874,58389,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/kyiv_golovne/105270,57783,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/rezident_ua/30980,55898,2026-12-17,1,neutral,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/mosiychuk72/54018,57604,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/times_ukraina/76538,53615,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/insiderukr/134798,53216,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/upg_official/73282,57012,2026-12-17,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/novini_ukrtg/92097,55083,2026-12-17,1,neutral,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/times_ukraina/73446,53659,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/insiderukr/133907,53222,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1438671515/87940,55557,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/kyiv_golovne/109750,57771,2026-12-17,1,negative,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/mosiychuk72/55215,57535,2026-12-17,1,mixed,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/truexakyiv/80457,55859,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/1278252976/105633,58503,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/bayranews/90264,58432,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/shv_ukr/26649,56348,2026-12-17,1,mixed,,,,,1,neutral,accuse,,,,negative
+СБУ,допис,випадкова,https://t.me/novini_ukrtg/85951,55132,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/novini_ukrtg/84969,55138,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukr_2025_ru/348214,59130,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/polytica_novyny/43621,58711,2026-12-17,1,mixed,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/voynareal/141042,54445,2026-12-17,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/tgsn_ua/125862,55349,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/shv_ukr/27276,56338,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/mosiychuk72/55428,57514,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/2060414600/36007,55739,2026-12-17,0,,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/tch_channel/226490,56533,2026-12-17,1,neutral,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/tgsn_ua/119781,55429,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/times_ukraina/69482,53718,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/ssternenko/63135,56044,2026-12-17,1,mixed,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/uniannet/203149,56639,2026-12-17,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/ukrainenow/84909,58561,2026-12-17,1,mixed,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/uanova/103250,57126,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/u_now/218065,54666,2026-12-17,1,neutral,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/vanek_nikolaev/43838,53869,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/antikor/129090,57962,2026-12-17,1,negative,,,,,1,negative,,,,,negative
+СБУ,допис,випадкова,https://t.me/ukr_2025_ru/325648,59310,2026-12-17,1,neutral,,,,,1,neutral,both,,,,neutral
+СБУ,допис,випадкова,https://t.me/operativnozsu/215452,59014,2026-12-17,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/uanova/101630,57155,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/truexakharkiv/106824,56971,2026-12-17,1,positive,,,,,1,neutral,defend,,,,positive
+СБУ,допис,випадкова,https://t.me/c/1400569744/129958,56153,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/u_now/214388,54712,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/lvivych_news/73641,57869,2026-12-17,1,positive,,,,,1,neutral,action,,,,neutral
+СБУ,допис,випадкова,https://t.me/c/2027743529/39051,59945,2026-12-17,1,neutral,,,,,1,neutral,other,,,,neutral
+СБУ,допис,випадкова,https://t.me/u_now/218249,54662,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/c/2060414600/43456,55665,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/voynareal/141533,54438,2026-12-17,1,positive,,,,,1,positive,,,,,positive
+СБУ,допис,випадкова,https://t.me/ukr_2025_ru/340572,59192,2026-12-17,1,negative,,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/smolii_ukraine/178127,57315,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/antikor/128865,57980,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/smolii_ukraine/178791,57304,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/54820,57577,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/upg_official/73282,57012,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/shv_ukr/26649,56348,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/uaonlii/136181,53380,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/uaonlii/136076,53385,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/polytica_novyny/43621,58711,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/voynareal/146253,54344,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/truexakyiv/97915,55817,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/insiderukr/137783,53184,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/uniannet/208146,56598,2026-12-18,,,accuse,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/operativnozsu/225360,58825,2026-12-18,,,both,,,,1,mixed,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1942204292/36636,55259,2026-12-18,,,both,,,,1,mixed,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1400569744/133992,56110,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/novynu_ukraina/79168,54520,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/2060414600/46307,55635,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/smolii_ukraine/162392,57329,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/tgsn_ua/123137,55399,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/novynu_ukraina/76267,54545,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/ukr_2025_ru/332942,59264,2026-12-18,,,other,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/u_now/218996,54640,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/2060414600/46890,55613,2026-12-18,,,defend,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/53221,57648,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/2060414600/46957,55610,2026-12-18,,,accuse,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/uanova/108558,57072,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/ssternenko/60415,56060,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1942204292/39783,55186,2026-12-18,,,defend,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/novini_ukrtg/87868,55124,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/uniannet/201236,56645,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/novynu_ukraina/75916,54550,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/times_ukraina/77079,53585,2026-12-18,,,defend,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/truexakyiv/85338,55842,2026-12-18,,,action,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/55428,57514,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/ssternenko/63135,56044,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/ukr_2025_ru/340572,59192,2026-12-18,,,other,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/53239,57642,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/2059151819/20396,58222,2026-12-18,,,accuse,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/u_now/219031,54637,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/voynareal/146042,54355,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/ukraina_novosti/118574,54976,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/ukraina_novosti/119017,54946,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1248149892/82646,54096,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/u_now/212340,54738,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/times_ukraina/71851,53682,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/anonymousforan/78677,58642,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/voynareal/142632,54422,2026-12-18,,,both,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/uniannet/198354,56663,2026-12-18,,,other,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/kievreal1/143167,54186,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/truexadnepr/101150,58536,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/u_now/209291,54789,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/zahid_golovne_ua/82788,56937,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/rezident_ua/31066,55886,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1942204292/39095,55231,2026-12-18,,,defend,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/rezident_ua/31267,59914,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1942204292/36614,55260,2026-12-18,,,defend,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/insiderukr/137756,53187,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/insiderukr/138489,53148,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/truexakyiv/84999,55848,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/insiderukr/138392,53154,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/mosiychuk72/54449,57589,2026-12-18,,,other,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/uaonlii/136064,53386,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1248149892/82615,54097,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/insiderukr/137946,53175,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/operativnozsu/220741,58899,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1942204292/38595,55238,2026-12-18,,,other,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/truexanewsua/148363,53783,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1438671515/89669,55539,2026-12-18,,,accuse,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/2060414600/48803,55580,2026-12-18,,,both,,,,1,mixed,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/times_ukraina/77260,53578,2026-12-18,,,defend,,,,1,mixed,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/lachentyt/66033,53990,2026-12-18,,,action,,,,1,mixed,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/voynareal/145941,54361,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/times_ukraina/77373,53573,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/novynu_ukraina/73580,54581,2026-12-18,,,other,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1402499671/73713,57241,2026-12-18,,,both,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,складні випадки,https://t.me/u_now/219928,54612,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/c/1942204292/39696,55192,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,складні випадки,https://t.me/novini_ukrtg/92289,55081,2026-12-18,,,defend,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/kievreal1/143709,54183,2026-12-18,,,action,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/antikor/122218,58079,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/voynareal/146481,54328,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,випадкова,https://t.me/mandarinmedia_news/36451,56881,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/voynareal/147136,54284,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/c/1942204292/39192,55226,2026-12-18,,,defend,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,випадкова,https://t.me/uaonlii/132323,53439,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/ukrainenow/82781,58592,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/c/1402499671/75950,57220,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,випадкова,https://t.me/c/1400569744/134024,56108,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,випадкова,https://t.me/novini_ukrtg/87864,55125,2026-12-18,,,accuse,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/ukrainenow/83865,58574,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/mosiychuk72/52071,57715,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,випадкова,https://t.me/ukrinformator/100505,58263,2026-12-18,,,both,,,,1,neutral,both,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/c/1438194508/30533,56218,2026-12-18,,,other,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/novynu_ukraina/75840,54552,2026-12-18,,,accuse,,,,1,neutral,accuse,,,,negative
+СБУ,переказ звинувачень,випадкова,https://t.me/oko_ua/99620,55332,2026-12-18,,,both,,,,1,neutral,other,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/c/1400569744/134990,56095,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/timofii_kucher/66675,59054,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/antikor/127567,57997,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/voynareal/143261,54408,2026-12-18,,,both,,,,1,neutral,defend,,,,positive
+СБУ,переказ звинувачень,випадкова,https://t.me/antikor/126791,58010,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/uniannet/200102,56660,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/kievinfo_kyiv/110905,95798,2026-12-18,,,other,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/c/1278252976/106135,58498,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
+СБУ,переказ звинувачень,випадкова,https://t.me/insiderukr/128849,53303,2026-12-18,,,action,,,,1,neutral,action,,,,neutral
